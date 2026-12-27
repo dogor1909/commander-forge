@@ -1,0 +1,19 @@
+COMMANDER FORGE 5.10 — PACK PWA ANDROID
+
+Contenu :
+- index.html : application Commander Forge issue de la version 5.9, adaptée PWA
+- manifest.webmanifest : identité et paramètres d’installation
+- sw.js : cache de l’interface et ouverture hors ligne
+- icons/ : icônes Android
+
+INSTALLATION
+1. Héberger TOUS les fichiers et dossiers de ce pack sur un hébergement HTTPS (par exemple GitHub Pages ou Netlify).
+2. Ouvrir l’adresse HTTPS dans Chrome Android.
+3. Utiliser « Installer l’application » dans Commander Forge ou le menu Chrome > Installer l’application / Ajouter à l’écran d’accueil.
+4. Ouvrir l’application installée. Importer le catalogue Scryfall une première fois ; la base de cartes est conservée localement dans le navigateur/appareil.
+
+HORS LIGNE
+L’interface est mise en cache après la première visite. La recherche et la synchronisation Scryfall nécessitent une connexion. La base IndexedDB et les préférences restent locales à cet appareil et ne sont pas synchronisées entre appareils.
+
+IMPORTANT
+Un fichier HTML ouvert directement depuis le stockage du téléphone (file://) ne permet pas l’installation PWA. L’installation exige HTTPS (localhost est réservé au développement).
