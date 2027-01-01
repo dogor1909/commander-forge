@@ -1,4 +1,4 @@
-const CACHE_NAME = 'commander-forge-shell-v5-10';
+const CACHE_NAME = 'commander-forge-shell-v5-11';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
